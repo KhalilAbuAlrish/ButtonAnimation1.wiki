@@ -11,4 +11,6 @@ dependencyResolutionManagement {
     }
 }
 
+# build.gradle # 
 
+implementation 'com.github.varunest:sparkbutton:1.0.6'
